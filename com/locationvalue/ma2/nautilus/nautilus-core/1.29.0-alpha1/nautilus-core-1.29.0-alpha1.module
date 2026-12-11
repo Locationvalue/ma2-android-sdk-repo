@@ -1,0 +1,138 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.locationvalue.ma2.nautilus",
+    "module": "nautilus-core",
+    "version": "1.29.0-alpha1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.locationvalue.ma2.nautilus",
+          "module": "nautilus-tools-logging",
+          "version": {
+            "requires": "1.29.0-alpha1"
+          }
+        },
+        {
+          "group": "com.locationvalue.ma2.nautilus",
+          "module": "nautilus-tools-cryptography",
+          "version": {
+            "requires": "1.29.0-alpha1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "nautilus-core-1.29.0-alpha1.aar",
+          "url": "nautilus-core-1.29.0-alpha1.aar",
+          "size": 90536,
+          "sha512": "cf84c4df45338c4a4a690a9ac9ba53413fe2a387f769645260850aa8019b27b4eda55505b6d2128225ce85d8073f6bf0536acc0e29635716ab0678d1b665114c",
+          "sha256": "6bab6c311ba386d26ca8e9074883f0236a84f9d87f53a57cbf5da2e55f085a26",
+          "sha1": "0c8e5ca9030f97b0bb573db7b26072cde4c8042b",
+          "md5": "b15c0f878c0fead2ea8e9054705e07e3"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect"
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.18.0"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-process",
+          "version": {
+            "requires": "2.10.0"
+          }
+        },
+        {
+          "group": "com.locationvalue.ma2.nautilus",
+          "module": "nautilus-tools-logging",
+          "version": {
+            "requires": "1.29.0-alpha1"
+          }
+        },
+        {
+          "group": "com.locationvalue.ma2.nautilus",
+          "module": "nautilus-tools-cryptography",
+          "version": {
+            "requires": "1.29.0-alpha1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect",
+          "version": {
+            "requires": "2.4.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "nautilus-core-1.29.0-alpha1.aar",
+          "url": "nautilus-core-1.29.0-alpha1.aar",
+          "size": 90536,
+          "sha512": "cf84c4df45338c4a4a690a9ac9ba53413fe2a387f769645260850aa8019b27b4eda55505b6d2128225ce85d8073f6bf0536acc0e29635716ab0678d1b665114c",
+          "sha256": "6bab6c311ba386d26ca8e9074883f0236a84f9d87f53a57cbf5da2e55f085a26",
+          "sha1": "0c8e5ca9030f97b0bb573db7b26072cde4c8042b",
+          "md5": "b15c0f878c0fead2ea8e9054705e07e3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.locationvalue.ma2.nautilus",
+    "module": "nautilus-util-imaging",
+    "version": "1.29.0-alpha1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "nautilus-util-imaging-1.29.0-alpha1.aar",
+          "url": "nautilus-util-imaging-1.29.0-alpha1.aar",
+          "size": 7296,
+          "sha512": "f5ae88212d5e0b5c7f232b097b1c26a43dd3c94ef02e285dbe025f90ee5cac7ec26e5157454df20e0f8968af814c5698f1c48613a279a698d95aff73eeb1ce32",
+          "sha256": "4cf2cd03d83c76ada2ff0336e1d20927065dc907740cbe25d35488d052650858",
+          "sha1": "0c8fc5f339ad56f59b0f8ff1e37b25f5c12879b5",
+          "md5": "aa0728055a8df4beede5f20a204eac84"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.18.0"
+          }
+        },
+        {
+          "group": "io.coil-kt.coil3",
+          "module": "coil",
+          "version": {
+            "requires": "3.6.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "nautilus-util-imaging-1.29.0-alpha1.aar",
+          "url": "nautilus-util-imaging-1.29.0-alpha1.aar",
+          "size": 7296,
+          "sha512": "f5ae88212d5e0b5c7f232b097b1c26a43dd3c94ef02e285dbe025f90ee5cac7ec26e5157454df20e0f8968af814c5698f1c48613a279a698d95aff73eeb1ce32",
+          "sha256": "4cf2cd03d83c76ada2ff0336e1d20927065dc907740cbe25d35488d052650858",
+          "sha1": "0c8fc5f339ad56f59b0f8ff1e37b25f5c12879b5",
+          "md5": "aa0728055a8df4beede5f20a204eac84"
+        }
+      ]
+    }
+  ]
+}
